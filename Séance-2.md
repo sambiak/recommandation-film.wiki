@@ -11,3 +11,5 @@ Trouver l'utilisateur le plus proche qui a regardé le film en regardant la diff
 Faire un cahier des charges pour mieux se répartir les taches. Faire des fonctions biens définis individuellement. Savoir la sortie l'entrée. Organiser le github en dossiers un pour le code un pour le compte rendu. Ne pas oublier la documentation et faire des tests. Peut être utiliser les array de numpy.
 #Questions approchés lors de la séance
 Comment organiser les donnés d'une manière efficace? Gestion du sommeil et motivation.
+#Objectifs pour la prochaine séance
+Organiser les donnés sous la forme d'un numpy array. Mieux organiser le code et github.
