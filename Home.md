@@ -1,1 +1,1 @@
-Welcome to the recomendation-film wiki!
+Welcome to the recommandation-film wiki!
