@@ -1,6 +1,6 @@
 #Introduction
 Lors de la séance nous avons d’abord discuté du travail accompli lors de la semaine puis nous avons discuté d'algorithmes possibles. Nous avons ensuite vu les problèmes rencontrés lors de la séance et parlé des solutions possibles.
-#idées d'algorithme approché lors de la séance:
+#idées d'algorithme approchées lors de la séance:
 Un algorithme simple pour faire une comparaison avec les autres serait de faire la note moyenne de chacun des films.
 ##Anthony:
 Comparaisons d'utilisateur prendre un utilisateur qui a regardé les mêmes films pour comparer avec celui dont on veut prédire.
