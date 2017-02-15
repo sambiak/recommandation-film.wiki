@@ -21,3 +21,6 @@
 
 14h30 --> discussion, petit café pas piqué des hannetons
 
+#Apprentissage Latex ?
+https://openclassrooms.com/courses/redigez-des-documents-de-qualite-avec-latex
+
