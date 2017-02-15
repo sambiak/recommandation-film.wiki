@@ -13,5 +13,7 @@
 - réseau de neurones ? bien contenu alors !
 
 #Rdv 31 Mars
-12h-13h --> buffet miam miam (ou Sustentation Scientifique)
+12h-13h --> buffet miam miam (ou Sustentation Scientifique)\n
+13h-14h30 --> réunion d'équipe, présentations générales, et **présentation de notre projet**\n
+14h30 --> discussion, petit café pas piqué des hannetons\n
 
