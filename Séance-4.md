@@ -11,3 +11,7 @@
 - réécrire fonctions en essayant d'utiliser les matrices (produits matriciels)
 - utiliser fonction_cout pour essayer d'estimer l'erreur, vérifier avec un des x du sous_ensemble (apprendre théta sur une partie des données, puis estimer l'erreur sur une autre partie des données)
 - réseau de neurones ? bien contenu alors !
+
+#Rdv 31 Mars
+12h-13h --> buffet miam miam (ou Sustentation Scientifique)
+
