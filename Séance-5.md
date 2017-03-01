@@ -4,6 +4,7 @@
 * estimer taux d'erreur pour la régression
 * finaliser analyse données (figures et descriptions dans un document)
 * mettre au propre le travail partie régression (algos propres et commencer à rédiger rapport)
+* regarder partie sur recommandation du MOOC
 
 #Objectifs de fin
 * permettre à un nouvel utilisateur : 1) d'entrer des scores 2) d'avoir des recommandations
