@@ -1,6 +1,7 @@
 Lors de cette séance nous nous sommes rendus compte que plusieurs objectifs fixés lors de précédente séances n'ont pas été réalisé. Ces objectifs sont:
 - Rédiger proprement la descente du gradient
 - finaliser l'analyse des donnés (Besoin de réussir à installer matplotlib)
+
 Ceux ci sont donc a faire. 
 La séance a été concentré sur le passage a une représentation matricielle de la descente du gradient. Ainsi les notes prises doivent servir pour guider dans la formalisation de la descente du gradient.
 La journée porte ouvertes approchant a grand pas il devient important de finaliser certaine parties du projet avant de s'attaquer a des parties plus difficiles. Il faut notamment réfléchir comment présenter notre projet.
